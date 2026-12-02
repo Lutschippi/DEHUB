@@ -320,6 +320,7 @@ $ pip install dehub-knowledge --upgrade
 | [dbt tests](https://docs.getdbt.com/docs/build/data-tests) | - | Built-in dbt testing |
 | [Metaplane](https://www.metaplane.dev/) | - | Data observability |
 | [DQOps](https://dqops.com/) | ![Stars](https://img.shields.io/github/stars/dqops/dqo?style=flat-square&logo=github) | Automated data quality |
+| [Mailbox Folder Count Converter](https://robbzzilla.github.io/mailbox-evidence-checker-demo/#converter) | - | Browser-only conversion of mailbox folder-count CSV to JSON for migration QA |
 
 ### Streaming & Messaging
 
